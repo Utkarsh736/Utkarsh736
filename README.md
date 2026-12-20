@@ -1,79 +1,96 @@
-<h1 align="center">Hi 👋, I'm Utkarsh Tomar</h1>
-<h3 align="center">Applied AI / ML Engineer | RAG & LLM Applications | Computer Vision | ML Systems</h3>
+<h1 align="center">Utkarsh Tomar</h1>
 
 <p align="center">
-  <a href="https://utkarsh736.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/utkarsh736/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:utkarshtomar736@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail" alt="Email"/>
-  </a>
+  <strong>Applied AI/ML Engineer · GenAI & RAG Applications · Local-first Tools · LLM Systems</strong>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Utkarsh736&show_icons=true&theme=radical" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Utkarsh736&theme=radical" alt="GitHub Streak"/>
+  <a href="https://utkarsh736.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-222222?style=flat-square&logo=github&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/utkarsh736/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://latenttraversal.substack.com/"><img src="https://img.shields.io/badge/Latent_Traversal-Read-FF6719?style=flat-square&logo=substack&logoColor=white" alt="Substack"></a>
+  <a href="https://huggingface.co/Utkarsh736"><img src="https://img.shields.io/badge/Hugging_Face-Explore-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
+  <a href="mailto:utkarshtomar736@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
---- 
+---
 
-I build practical AI/ML systems and small implementations that help me understand how they work under the hood. My project-based work has covered computer vision, geospatial ML, low-resource language assessment, and ML pipelines. Recently, I've been focusing on retrieval and LLM applications while continuing to study transformers, inference, and model internals.
+I build practical AI applications and engineering tools, and I like understanding the systems underneath them.
 
- 
-I'm interested in work where I can combine solid engineering, careful evaluation, and clear communication—from an initial baseline to a useful, documented system.
+I have **4+ years of project-based AI/ML experience since 2022**, spanning computer vision, OCR/NLP, geospatial ML, model workflows and GenAI. My current work focuses on **RAG and agentic applications, local-first software, and LLM inference systems**.
 
- 
+## Current focus
 
-## Featured work
-| Project | What it explores |
+| Area | What I'm working on |
 |---|---|
-| [RAG Search Engine](https://github.com/Utkarsh736/rag-search-engine) | A Boot.dev RAG Search Engine course project exploring movie search across 5,000 records, BM25 + semantic retrieval, Reciprocal Rank Fusion, reranking, citation-aware RAG, CLIP image search, and evaluation scripts. |
-| Odia skill assessment | Project-based work on a low-resource language assessment workflow involving handwriting/OCR, answer scoring, and report generation. See my portfolio for the case study; contributions should be attributed by project. |
-| Power infrastructure from satellite imagery | YOLOv5/YOLT object-detection workflow for mapping power infrastructure from satellite images, including data preparation and team coordination. |
-| [Transformer / ViT implementations and notes](https://utkarsh736.github.io/) | From-scratch implementations and write-ups on attention, training, generation, and vision transformers. |
+| **Applied AI** | RAG, embeddings, LLM applications, agent workflows, OCR and evaluation |
+| **Local-first software** | Private desktop tools, safe CLI workflows and user-controlled model/API integrations |
+| **AI systems** | Autoregressive inference, batching, serving concepts and performance measurement |
 
- 
-## Current interests
-- RAG quality: retrieval, ranking, evaluation sets, and failure analysis
-- LLM application engineering: structured outputs, APIs, and dependable workflows
-- Inference engineering and performance measurement
-- Transformer internals, mechanistic interpretability, and small reproducible experiments
+## Selected projects
 
+| Project | What it does | Status |
+|---|---|---|
+| [**PrepPilot**](https://github.com/Utkarsh736/PrepPilot) | AI interview coach and resume assistant. Uses document-grounded context, RAG and agent workflows for interview practice, resume tailoring and critique. | **Alpha · guest demo available** |
+| [**Meaify**](https://github.com/Utkarsh736/meaify) | Handwritten-answer evaluation prototype combining vision OCR, rubric-based scoring, question-level feedback and a voice assistant. | Prototype |
+| [**Tidy**](https://github.com/Utkarsh736/tidy) | Local-first Linux CLI for organising messy directories, with dry-run planning, explicit execution, quarantine and undo. | Usable CLI |
+| [**Blox**](https://github.com/Utkarsh736/blox) | Local-first Linux desktop resume studio and interview mentor, built with Tauri, React and a Python FastAPI sidecar. Ollama is preferred; API providers are optional. | MVP |
+| [**Opportunity Agent**](https://github.com/Utkarsh736/opportunity-agent) | Job/freelance opportunity discovery with resume-aware ranking, deterministic matching, evaluation, guardrails and observability. | Project |
+| [**Relay**](https://github.com/Utkarsh736/relay) | Educational PyTorch-first LLM inference engine. Current milestones include a manual autoregressive baseline and static batching with greedy decoding. | In progress |
 
-## Find me elsewhere
+## More work
 
-- [Portfolio](https://utkarsh736.github.io/)
-- [LinkedIn](https://www.linkedin.com/in/utkarsh736/)
-- [Substack — Latent Traversal](https://latenttraversal.substack.com/)
-- [Hugging Face](https://huggingface.co/Utkarsh736)
-- [TensorTonic](https://www.tensortonic.com/profile/utkarshtomar736)
+- [**Audit**](https://github.com/Utkarsh736/audit) — deterministic scanner for code projects and LLM applications, with CLI/JSON output, a dashboard and optional LLM-enriched remediation. Security effectiveness still needs evaluation against a labelled benchmark.
+- [**Vellum**](https://github.com/Utkarsh736/vellum) — offline-first PDF/EPUB reader for desktop and Android, sharing a Rust core. Files stay on device; no network permission or telemetry.
+- [**Forge Agent**](https://github.com/Utkarsh736/forge-agent) — a model-agnostic Python agent harness. Currently pre-alpha; provider boundary and basic interactive runtime are implemented, while tools and persistence remain planned.
+- [**VLM Lab**](https://github.com/Utkarsh736/vlm-lab) — notebook-based experiments with vision-language model pretraining, fine-tuning and evaluation.
+- [**Open Cricket Analytics**](https://github.com/Utkarsh736/open-cricket-analytics) — Cricsheet JSON ingestion, clean tables and descriptive cricket metrics; no ML model training is claimed.
+- [**Workflow Agent**](https://github.com/Utkarsh736/workflow-agent) — a learning build exploring an arXiv-to-daily-digest workflow with tool calling.
+- [**RAG Search Engine**](https://github.com/Utkarsh736/rag-search-engine) — hybrid retrieval and multimodal search over a movie dataset, including BM25, dense embeddings, reranking, citations and evaluation. This began as a guided course project and was extended as a learning build.
 
-I value reproducible experiments, readable code, and honest notes about what worked, what failed, and what I would improve next.
+## Earlier collaborative work
 
-#### Tech
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![DVC](https://img.shields.io/badge/-DVC-13ADC7?style=flat&logo=dvc&logoColor=white)
-![MLflow](https://img.shields.io/badge/-MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
+Before my independent builds, I contributed to **project-based AI/ML collaborations at Omdena (May 2022–January 2026)**. The work included low-resource-language handwritten assessment, power-infrastructure detection from satellite imagery, humanitarian mapping and code-embedding retrieval. Contributions varied by project and included technical implementation, evaluation, prototype delivery and team coordination.
 
-![Utkarsh's GitHub stats](https://github-readme-stats.vercel.app/api?username=utkarsh736&show_icons=true&theme=radical)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=utkarsh736&layout=compact)](https://github.com/utkarsh736/github-readme-stats)
+## Technical toolkit
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Generative_AI-6B46C1?style=flat-square" alt="Generative AI">
+  <img src="https://img.shields.io/badge/RAG-334155?style=flat-square" alt="RAG">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Utkarsh736&show_icons=true&hide_border=true&hide_rank=true&theme=transparent" alt="GitHub statistics">
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Utkarsh736&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph">
+</p>
+
+<!-- Optional: enable the contribution-snake workflow in .github/workflows/generate-snake.yml, then uncomment this block.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Utkarsh736/Utkarsh736/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Utkarsh736/Utkarsh736/output/github-snake.svg">
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Utkarsh736/Utkarsh736/output/github-snake.svg">
+  </picture>
+</p>
+-->
+
+## Writing and notes
+
+- [Why do we go downhill, Bruce?](https://latenttraversal.substack.com/p/why-do-we-go-downhill-bruce) — gradient descent from first principles.
+- [Keeping Up with the GPUs](https://latenttraversal.substack.com/p/keeping-up-with-the-gpus) — why GPUs are fast.
+- [Vision Transformer from Scratch](https://utkarsh736.github.io/blogs/posts/ViT_From_Scratch.html)
+- [Transformer from Scratch](https://utkarsh736.github.io/blogs/posts/Transformer_From_Scratch.html)
 
 ---
 
-
-### Other Projects
-| Project | Description | Tech | Link |
-|---|---|---|---|
-| **Handwritten Math Evaluator** | CV + Gemini LLM evaluation of handwritten Odia equations | Python, TF, Gradio, Gemini | [Repo](https://github.com/Utkarsh736/agent) |
-| **Rice Disease Classifier** | CNN for crop disease diagnosis (farmer-facing web app) | TF/Keras, Flask, Streamlit | [Repo](https://github.com/Utkarsh736/FlaskBlog) |
-| **Energy Efficiency / Grid** | ML comparison: Linear vs Random Forest for energy estimates | Jupyter, Python | [Repo](https://github.com/Utkarsh736/Energy_Efficiency) |
-| **AI Hand Pose** | Hand pose recognition experiments | Python, CV | [Repo](https://github.com/Utkarsh736/AI-HandPose-Recognition) |
-| **AI Joke Generator** | TypeScript-based joke generation experiment | TypeScript | [Repo](https://github.com/Utkarsh736/AI-Joke-Generator) |
-
----
-
+<p align="center"><sub>Reproducible experiments · readable code · honest notes about what worked, what failed and what I would improve next.</sub></p>
