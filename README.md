@@ -74,7 +74,6 @@ Before my independent builds, I contributed to **project-based AI/ML collaborati
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Utkarsh736&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph">
 </p>
 
-<!-- Optional: enable the contribution-snake workflow in .github/workflows/generate-snake.yml, then uncomment this block.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Utkarsh736/Utkarsh736/output/github-snake-dark.svg">
@@ -82,7 +81,6 @@ Before my independent builds, I contributed to **project-based AI/ML collaborati
     <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Utkarsh736/Utkarsh736/output/github-snake.svg">
   </picture>
 </p>
--->
 
 ## Writing and notes
 
